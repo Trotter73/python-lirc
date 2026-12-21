@@ -31,7 +31,7 @@ GLOBAL_CONFIG_FILE = "/etc/lirc/lircrc"
 initialised = False
 config = None
 
-cdef extern from "lirc/include/media/lirc.h":
+cdef extern from "linux/lirc.h":
     ctypedef int lirc_t
     ctypedef unsigned int __u32
     unsigned long _LIRC_GET_SEND_MODE "LIRC_GET_SEND_MODE"
