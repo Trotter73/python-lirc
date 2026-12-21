@@ -1,2 +1,3 @@
-include README.md
-include CHANGELOG
+include README.md CHANGELOG COPYING
+include lirc/lirc.pyx lirc/lirc_client.pxd
+recursive-include tests *

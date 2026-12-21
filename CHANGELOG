@@ -1,6 +1,13 @@
 Change Log
 ==========
 
+v1.2.4
+------
+- Build on current Python and LIRC: take the ioctl/PULSE constants from the
+  kernel's <linux/lirc.h> (the old lirc/include/media/lirc.h path no longer
+  exists), build with Cython 3 (language_level=3) via pyproject.toml, and drop
+  the Python 2 and AGPL classifiers.
+
 v1.2.3
 ------
 - Rebuilt (again) and uploaded to PyPi.
