@@ -3,6 +3,7 @@ Change Log
 
 v1.2.4
 ------
+- Fork notice and install-from-GitHub instructions in the README (for pifacecad).
 - Build on current Python and LIRC: take the ioctl/PULSE constants from the
   kernel's <linux/lirc.h> (the old lirc/include/media/lirc.h path no longer
   exists), build with Cython 3 (language_level=3) via pyproject.toml, and drop
