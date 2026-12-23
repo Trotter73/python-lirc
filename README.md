@@ -20,8 +20,10 @@ What is different from upstream:
   packages on PyPI are the old upstream releases. The unrelated `lirc` package
   on PyPI is a different library and is *not* what pifacecad needs.
 
-Built and import-tested on Python 3.13 (Raspberry Pi OS). It has not yet been
-tried with a real remote.
+Built on Python 3.13 (Raspberry Pi OS Trixie, 32-bit) and tested with a real
+IR remote on a PiFace CAD, with `lircd` reading kernel-decoded key events (the
+`devinput` driver): `lirc.init()` and `lirc.nextcode()` return the configured
+strings for button presses.
 
 Do you need it? Since Linux 4.18 IR is handled in-kernel and events appear like
 keyboard input, so new projects are better off with `ir-keytable` from
